@@ -2,7 +2,7 @@
 
 ## Active plan
 
-- [ ] 1: lexer tests for integers and plus
+- [x] 1: lexer tests for integers and plus
   kind: tests
   done when: `node --test` is red because `src/lexer.js` is missing
 
