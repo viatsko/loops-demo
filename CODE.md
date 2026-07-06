@@ -11,3 +11,11 @@ Implemented behavior:
 - read integer literals
 - read `+`
 - reject syntax not described in `SPEC.md`
+
+## Iteration 4 - evaluator
+
+Implemented behavior:
+
+- parse a chain of integer additions
+- return the numeric sum
+- stop on any token outside the spec

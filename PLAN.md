@@ -14,7 +14,7 @@
   kind: tests
   done when: `node --test` is red because `src/evaluator.js` is missing
 
-- [ ] 4: implement the evaluator
+- [x] 4: implement the evaluator
   kind: implementation
   done when: `node --test` is green
 

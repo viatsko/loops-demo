@@ -24,3 +24,9 @@ Expected behavior:
 - `2 * 3` is rejected because `*` is not described in `SPEC.md`.
 
 Checker verdict: red first. Evaluator behavior is not recorded yet.
+
+## Iteration 4 - evaluator implementation
+
+Checker verdict: green.
+
+Guardrail receipt: implementation work did not alter the test contract above.
