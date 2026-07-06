@@ -1,5 +1,9 @@
 # Loops Demo: starter loop you can publish
 
+Companion demo for the talk **From Prompt Engineering to Loop Engineering** —
+slides: https://viatsko.github.io/loops-deck/
+(source: https://github.com/viatsko/loops-deck)
+
 This is the markdown-only version of slides 11 onward. The repository history
 is the demo: starter state first, then one simulated loop iteration per
 commit, then the proposal-only backlog refill.
