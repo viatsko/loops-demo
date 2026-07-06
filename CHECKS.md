@@ -9,3 +9,9 @@ Expected behavior:
 
 Checker verdict: red first. The implementation file does not exist yet, so the
 new test would fail for the right reason.
+
+## Iteration 2 - lexer implementation
+
+Checker verdict: green.
+
+Guardrail receipt: implementation work did not alter the test contract above.

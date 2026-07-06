@@ -6,7 +6,7 @@
   kind: tests
   done when: `node --test` is red because `src/lexer.js` is missing
 
-- [ ] 2: implement the lexer
+- [x] 2: implement the lexer
   kind: implementation
   done when: `node --test` is green
 
