@@ -16,6 +16,15 @@ Checker verdict: green.
 
 Guardrail receipt: implementation work did not alter the test contract above.
 
+## Iteration 5 - CLI tests
+
+Expected behavior:
+
+- input `2 + 3` prints `5`.
+- input `2 * 3` exits as an error with the spec-boundary message.
+
+Checker verdict: red first. CLI behavior is not recorded yet.
+
 ## Iteration 3 - evaluator tests
 
 Expected behavior:

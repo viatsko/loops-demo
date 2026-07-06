@@ -18,7 +18,7 @@
   kind: implementation
   done when: `node --test` is green
 
-- [ ] 5: CLI tests for output and syntax errors
+- [x] 5: CLI tests for output and syntax errors
   kind: tests
   done when: `node --test` is red because `loop.js` is missing
 

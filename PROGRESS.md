@@ -4,3 +4,4 @@
 - 06:10 iteration 2 implemented the lexer behavior; checker says the lexer contract is green.
 - 06:15 iteration 3 wrote evaluator checks for chained addition and unsupported syntax.
 - 06:20 iteration 4 implemented evaluator behavior; checker says evaluator checks are green.
+- 06:25 iteration 5 wrote CLI checks for successful output and syntax errors.
