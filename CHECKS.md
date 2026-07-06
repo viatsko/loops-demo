@@ -15,3 +15,12 @@ new test would fail for the right reason.
 Checker verdict: green.
 
 Guardrail receipt: implementation work did not alter the test contract above.
+
+## Iteration 3 - evaluator tests
+
+Expected behavior:
+
+- `2 + 3 + 4` evaluates to `9`.
+- `2 * 3` is rejected because `*` is not described in `SPEC.md`.
+
+Checker verdict: red first. Evaluator behavior is not recorded yet.

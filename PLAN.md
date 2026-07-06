@@ -10,7 +10,7 @@
   kind: implementation
   done when: `node --test` is green
 
-- [ ] 3: evaluator tests for chained addition and unsupported syntax
+- [x] 3: evaluator tests for chained addition and unsupported syntax
   kind: tests
   done when: `node --test` is red because `src/evaluator.js` is missing
 
