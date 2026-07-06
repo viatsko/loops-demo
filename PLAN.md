@@ -28,4 +28,10 @@
 
 ## Backlog - agent-proposed
 
-(empty until the loop finishes the active plan)
+- [ ] 7: subtraction checks
+  kind: proposal
+  done when: a human approves the syntax and moves this into the active plan
+
+- [ ] 8: README examples
+  kind: proposal
+  done when: a human approves the doc scope and examples

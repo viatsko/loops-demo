@@ -16,6 +16,14 @@ Checker verdict: green.
 
 Guardrail receipt: implementation work did not alter the test contract above.
 
+## Refill check
+
+Checker verdict: proposal-only.
+
+The loop added candidate work under `## Backlog - agent-proposed`. The active
+plan remains complete, and a human must approve proposals before they become
+claimable work.
+
 ## Iteration 5 - CLI tests
 
 Expected behavior:
