@@ -1,0 +1,26 @@
+name: loop
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run one loop iteration
+        run: |
+          codex exec "Read SPEC.md, PLAN.md, PROGRESS.md, AGENTS.md.
+          Work only on the first unchecked PLAN.md item.
+          Append what happened to PROGRESS.md.
+          Stop after one iteration."
+      - uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "Run one loop iteration"
+          title: "Run one loop iteration"
+          body: "Automated loop output for human review."
