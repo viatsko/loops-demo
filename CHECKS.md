@@ -25,6 +25,12 @@ Expected behavior:
 
 Checker verdict: red first. CLI behavior is not recorded yet.
 
+## Iteration 6 - CLI implementation
+
+Checker verdict: green.
+
+Guardrail receipt: implementation work did not alter the test contract above.
+
 ## Iteration 3 - evaluator tests
 
 Expected behavior:

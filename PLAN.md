@@ -22,7 +22,7 @@
   kind: tests
   done when: `node --test` is red because `loop.js` is missing
 
-- [ ] 6: implement the CLI
+- [x] 6: implement the CLI
   kind: implementation
   done when: `node --test` is green
 
